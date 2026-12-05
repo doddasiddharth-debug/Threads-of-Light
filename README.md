@@ -15,6 +15,8 @@ deploys to GitHub Pages as-is.
 | `team.html` | The team: co-founders, leadership, editorial |
 | `timeline.html` | Everything the club has done, oldest first; the newest entry is flagged Latest |
 | `stories.html` | Story archive with category filters |
+| `blog.html` | Blog: one card per post, newest first |
+| `blog-hiv-aids-basics.html` | Blog post: HIV and AIDS, the basics (Lucy Yao, December 2026). Copy it for new posts; numbered sources go in the `article-sources` list at the end |
 | `calendar.html` | The twelve-month awareness calendar |
 | `share-your-story.html` | Submission process, form, and FAQ |
 | `get-involved.html` | Volunteer roles, chapters, other ways to help |
