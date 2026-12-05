@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Libre+Baskerville:ital@1&display=swap" rel="stylesheet">
 <meta name="theme-color" content="#3434AA">
-<link rel="stylesheet" href="assets/css/style.css?v=25">
+<link rel="stylesheet" href="assets/css/style.css?v=26">
 </head>
 <body>
 
@@ -62,6 +62,17 @@
   <article class="section-tight">
     <div class="container article">
 
+      <figure class="article-figure ribbon-figure">
+        <div class="ribbon-wrap">
+          <svg viewBox="0 0 200 250" class="ribbon-svg" aria-hidden="true" focusable="false">
+            <path d="M100 30 C148 30 152 102 110 140 L52 222" fill="none" stroke="#A0454D" stroke-width="30" stroke-linejoin="round"/>
+            <path d="M100 30 C52 30 48 102 90 140 L148 222" fill="none" stroke="#C9636B" stroke-width="30" stroke-linejoin="round"/>
+            <path d="M88 44 C70 50 66 84 80 110" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <figcaption>The red ribbon: a worldwide symbol of HIV awareness and support for people living with HIV.</figcaption>
+      </figure>
+
       <div class="fact-box">
         <h2>The short version</h2>
         <ul>
@@ -80,6 +91,21 @@
         <li><strong>CD4 count:</strong> how many CD4 cells (the guards) are in a cubic millimeter of blood. A healthy count is usually between about 500 and 1,800.<sup><a href="#src-1">1</a></sup></li>
         <li><strong>Viral load:</strong> how much HIV is in the blood. In general, the higher someone’s viral load, the more likely they are to pass HIV on.<sup><a href="#src-2">2</a></sup></li>
       </ul>
+
+      <figure class="cd4-scale">
+        <div class="cd4-bar" aria-hidden="true">
+          <span class="seg seg-aids" style="flex:200"></span><span class="seg seg-low" style="flex:300"></span><span class="seg seg-ok" style="flex:1300"></span>
+        </div>
+        <div class="cd4-ticks" aria-hidden="true">
+          <span style="left:0">0</span><span style="left:11.1%">200</span><span style="left:27.8%">500</span><span style="left:100%">1,800</span>
+        </div>
+        <div class="cd4-keys">
+          <span><i class="dot seg-aids"></i>Below 200: AIDS</span>
+          <span><i class="dot seg-low"></i>200 to 500: lower than healthy</span>
+          <span><i class="dot seg-ok"></i>About 500 to 1,800: healthy range</span>
+        </div>
+        <figcaption>CD4 count, in cells per cubic millimeter of blood.<sup><a href="#src-1">1</a>, <a href="#src-6">6</a></sup></figcaption>
+      </figure>
       <p>When HIV goes untreated, the viral load climbs and the CD4 count falls. How those two numbers move is what separates the three stages.<sup><a href="#src-3">3</a></sup></p>
 
       <figure class="illus">
@@ -114,6 +140,11 @@
 
       <h2>Stage 1: Acute HIV infection</h2>
       <p>Acute HIV is the earliest stage. Within 2 to 4 weeks after getting HIV, about two-thirds of people have a flu-like illness.<sup><a href="#src-4">4</a></sup> Symptoms can include fever, chills, rash, night sweats, muscle aches, sore throat, tiredness, swollen lymph nodes, and mouth ulcers, but some people have no symptoms at all.<sup><a href="#src-5">5</a></sup> That’s one reason many people don’t realize they have HIV.</p>
+
+      <figure class="chip-figure">
+        <ul class="chip-grid" aria-label="Possible symptoms of acute HIV"><li>Fever</li><li>Chills</li><li>Rash</li><li>Night sweats</li><li>Muscle aches</li><li>Sore throat</li><li>Tiredness</li><li>Swollen lymph nodes</li><li>Mouth ulcers</li></ul>
+        <figcaption>Possible flu-like symptoms of acute HIV. Some people have none at all.<sup><a href="#src-5">5</a></sup></figcaption>
+      </figure>
       <p>During this stage, the virus multiplies quickly and spreads through the body. In our building, it’s the moment the intruders first get in and start copying themselves faster than the guards can respond. The CD4 count drops, and the viral load shoots up.<sup><a href="#src-3">3</a></sup></p>
       <p>That very high viral load makes this stage especially easy to pass on. For each sex act, the risk of getting HIV from someone with acute HIV who isn’t on treatment is about 7 times greater than from someone in the next, symptom-free stage.<sup><a href="#src-2">2</a></sup> If you think you may have been exposed in the last 72 hours, emergency medicine called PEP can still prevent HIV, so get medical care right away.</p>
 
@@ -124,6 +155,8 @@
       <h2>Stage 3: AIDS</h2>
       <p>AIDS, or acquired immunodeficiency syndrome, is the most severe stage of HIV infection. A person is diagnosed with AIDS when their CD4 count falls below 200 cells per cubic millimeter of blood, or when they develop certain illnesses called opportunistic infections.<sup><a href="#src-6">6</a></sup></p>
       <p>Opportunistic infections are infections that show up more often, and hit harder, in people whose immune systems are weakened.<sup><a href="#src-7">7</a></sup> With so few guards left, germs that a healthy body would fight off easily can cause serious illness. Examples include <strong>Pneumocystis pneumonia (PCP)</strong>, <strong>tuberculosis</strong>, <strong>toxoplasmosis</strong>, and certain fungal and yeast infections.<sup><a href="#src-8">8</a></sup></p>
+
+      <div class="oi-grid" aria-label="Examples of opportunistic infections"><div class="oi-card"><h3>Pneumocystis pneumonia (PCP)</h3><p>A serious lung infection caused by a fungus.</p></div><div class="oi-card"><h3>Tuberculosis (TB)</h3><p>A bacterial infection that most often attacks the lungs.</p></div><div class="oi-card"><h3>Toxoplasmosis</h3><p>An infection caused by a parasite.</p></div><div class="oi-card"><h3>Fungal and yeast infections</h3><p>Such as yeast infections of the mouth and throat.</p></div></div>
       <p>People with AIDS can have a high viral load and may pass HIV to others easily.<sup><a href="#src-2">2</a></sup> Without treatment, people who reach this stage typically survive about three years.<sup><a href="#src-6">6</a></sup></p>
 
       <figure class="pullquote article-quote">
@@ -132,6 +165,27 @@
 
       <h2>Treatment changes the story</h2>
       <p>Everything above describes HIV <em>without</em> treatment. With treatment, the picture looks very different. Antiretroviral therapy (ART) stops HIV from copying itself, so the viral load falls and the CD4 count can recover. People who take their HIV medicine as prescribed and keep an undetectable viral load stay healthy and will not progress to AIDS.<sup><a href="#src-4">4</a></sup> They also won’t pass HIV on through sex, which Lucy explained in <a href="blog-hiv-aids-basics.html">the first post</a>.</p>
+
+      <div class="compare-cards">
+        <div class="compare-card without">
+          <h3>Without treatment</h3>
+          <ul>
+            <li>HIV keeps copying itself</li>
+            <li>CD4 cells keep falling</li>
+            <li>Usually reaches AIDS in 10 years or longer</li>
+            <li>About 3 years of survival after AIDS</li>
+          </ul>
+        </div>
+        <div class="compare-card with">
+          <h3>With treatment (ART)</h3>
+          <ul>
+            <li>HIV stops copying itself</li>
+            <li>CD4 cells can recover</li>
+            <li>Does not progress to AIDS</li>
+            <li>Not passed on through sex (U=U)</li>
+          </ul>
+        </div>
+      </div>
       <p>It’s never too late to start, either. Even for someone whose HIV has already progressed to AIDS, HIV medicine can lower the virus to undetectable levels and allow more CD4 cells to regenerate.<sup><a href="#src-3">3</a></sup> But the earlier treatment begins, the more of the immune system it protects, and that starts with knowing your status.</p>
 
       <h2>Why testing early matters</h2>
