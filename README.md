@@ -15,9 +15,11 @@ deploys to GitHub Pages as-is.
 | `team.html` | The team: co-founders, leadership, editorial |
 | `timeline.html` | Everything the club has done, oldest first; the newest entry is flagged Latest |
 | `stories.html` | Story archive with category filters |
-| `blog.html` | Blog: one card per post, ordered so they read best (an overview before the posts that build on it), not simply newest first. No "Part 1/Part 2" labels |
+| `blog.html` | Blog: posts grouped by awareness month (newest month first). Within a month, cards are ordered so they read best (an overview before the posts that build on it), not simply newest first. No "Part 1/Part 2" labels |
 | `blog-hiv-aids-basics.html` | Blog post: HIV and AIDS, the basics (Lucy Yao, December 2026). Copy it for new posts; numbered sources go in the `article-sources` list at the end |
 | `blog-hiv-to-aids-progression.html` | Blog post: From HIV to AIDS, how the infection progresses (Siddharth Dodda, December 2026), with a progression chart and a test window-period table |
+| `blog-diabetes-basics.html`, `blog-type-1-vs-type-2-diabetes.html`, `blog-prediabetes-prevention.html`, `blog-living-with-diabetes.html` | Diabetes Awareness Month series (November 2026), in reading order: the basics; type 1 vs. type 2; prediabetes and prevention; warning signs, daily care and emergencies |
+| `blog-breast-cancer-basics.html`, `blog-breast-cancer-early-detection.html`, `blog-breast-cancer-risk-factors.html`, `blog-breast-cancer-treatment-support.html` | Breast Cancer Awareness Month series (October 2026), in reading order: the basics; signs and screening; risk factors; treatment and how to support someone |
 | `calendar.html` | The twelve-month awareness calendar |
 | `share-your-story.html` | Submission process, form, and FAQ |
 | `get-involved.html` | Volunteer roles, chapters, other ways to help |

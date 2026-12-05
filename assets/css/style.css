@@ -902,3 +902,30 @@ a.story-card:hover h3 { color: var(--brand); }
 @media (max-width: 960px) {
   .hero-banner.has-photo::before { background: linear-gradient(to top, rgba(23, 23, 86, 0.78) 0%, rgba(23, 23, 86, 0.5) 100%), var(--brand); }
 }
+
+/* ---------- blog: shared components for the monthly series ---------- */
+.compare-card.cmp-a { background: var(--sky-tint); }
+.compare-card.cmp-a h3 { color: var(--sky-ink); }
+.compare-card.cmp-b { background: var(--rose-tint); }
+.compare-card.cmp-b h3 { color: var(--rose-ink); }
+.callout-note { margin: 0 0 1.3em; padding: 16px 20px; border-radius: var(--radius-md); background: var(--sky-tint); border-left: 4px solid var(--sky); }
+.article .callout-note p { margin: 0; font-size: 16.5px; line-height: 1.6; color: var(--ink); }
+.stat-tiles.stat-tiles-3 { grid-template-columns: repeat(3, 1fr); }
+.stat-tiles.stat-tiles-2 { grid-template-columns: repeat(2, 1fr); }
+.symbol-pink .ribbon-wrap { background: linear-gradient(135deg, #FCE4EE, var(--bg-alt)); }
+.symbol-blue .ribbon-wrap { background: linear-gradient(135deg, var(--sky-tint), var(--bg-alt)); }
+.symbol-blue .ribbon-svg { width: 120px; }
+.blog-thumb-breast { display: flex; align-items: center; justify-content: center; gap: 18px; background: linear-gradient(135deg, #FCE4EE, var(--bg-alt)); color: #A3416D; }
+.blog-thumb-diabetes { display: flex; align-items: center; justify-content: center; gap: 18px; background: linear-gradient(135deg, var(--sky-tint), var(--bg-alt)); color: var(--sky-ink); }
+.blog-thumb-breast span, .blog-thumb-diabetes span { font-family: var(--font-display); font-size: 24px; font-weight: 800; letter-spacing: -0.02em; text-align: left; line-height: 1.1; }
+.story-thumb .ribbon-thumb { width: 60px; height: auto; }
+.blog-month { margin: 0 0 56px; }
+.blog-month:last-child { margin-bottom: 0; }
+.blog-month-head { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin: 0 0 22px; padding-bottom: 12px; border-bottom: 1px solid var(--line-strong); }
+.blog-month-head h2 { font-size: clamp(22px, 2.4vw, 28px); margin: 0; }
+.blog-month-head span { font-family: var(--font-display); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+@media (max-width: 640px) { .stat-tiles.stat-tiles-3 { grid-template-columns: 1fr; } }
+
+/* In-text links inside blog posts (links to other posts and pages; citations keep their own style) */
+.article p > a:not(.link-arrow), .article li > a, .article td > a { color: var(--brand); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; font-weight: 600; }
+.article p > a:not(.link-arrow):hover, .article li > a:hover, .article td > a:hover { color: var(--brand-deep); text-decoration-thickness: 2px; }
