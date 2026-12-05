@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Libre+Baskerville:ital@1&display=swap" rel="stylesheet">
 <meta name="theme-color" content="#3434AA">
-<link rel="stylesheet" href="assets/css/style.css?v=23">
+<link rel="stylesheet" href="assets/css/style.css?v=24">
 </head>
 <body>
 
@@ -62,6 +62,17 @@
   <article class="section-tight">
     <div class="container article">
 
+      <figure class="article-figure ribbon-figure">
+        <div class="ribbon-wrap">
+          <svg viewBox="0 0 200 250" class="ribbon-svg" aria-hidden="true" focusable="false">
+            <path d="M100 30 C148 30 152 102 110 140 L52 222" fill="none" stroke="#A0454D" stroke-width="30" stroke-linejoin="round"/>
+            <path d="M100 30 C52 30 48 102 90 140 L148 222" fill="none" stroke="#C9636B" stroke-width="30" stroke-linejoin="round"/>
+            <path d="M88 44 C70 50 66 84 80 110" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <figcaption>The red ribbon is the worldwide symbol of HIV awareness and support for people living with HIV.</figcaption>
+      </figure>
+
       <div class="fact-box">
         <h2>The short version</h2>
         <ul>
@@ -78,30 +89,81 @@
       <p>HIV stands for <strong>human immunodeficiency virus</strong>. It is a small germ that attacks the immune system, the part of your body that fights off infections. Specifically, it targets <strong>CD4 cells</strong> (also called CD4 T cells), a kind of white blood cell that helps organize the body’s defenses.<sup><a href="#src-1">1</a></sup></p>
       <p>Think of CD4 cells as the security guards protecting an important building: your body. HIV sneaks into the building, takes over the guards, and turns them into factories that make more copies of the virus. Each new copy goes looking for more guards. Over time, the security team gets smaller and weaker, and that leaves the building open to break-ins it would normally stop with ease.</p>
 
+      <figure class="illus">
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+          <defs>
+            <g id="cd4"><circle r="17" fill="#3434AA"/><path d="M0 -9 L8 -6 L8 1 C8 6 4 9 0 11 C-4 9 -8 6 -8 1 L-8 -6 Z" fill="#FFFFFF"/></g>
+            <g id="cd4-weak"><circle r="17" fill="#CBC8D4"/><path d="M0 -9 L8 -6 L8 1 C8 6 4 9 0 11 C-4 9 -8 6 -8 1 L-8 -6 Z" fill="#FFFFFF" opacity="0.8"/></g>
+            <g id="hiv"><g stroke="#A0454D" stroke-width="2"><line x1="0" y1="-12" x2="0" y2="12"/><line x1="-12" y1="0" x2="12" y2="0"/><line x1="-8.5" y1="-8.5" x2="8.5" y2="8.5"/><line x1="-8.5" y1="8.5" x2="8.5" y2="-8.5"/></g><circle r="7.5" fill="#C9636B"/><circle r="3" fill="#FBE6E7"/></g>
+          </defs>
+        </svg>
+        <div class="illus-steps">
+          <div class="illus-step">
+            <svg viewBox="0 0 240 170" role="img" aria-label="Five healthy CD4 cells, drawn as blue circles with shields" focusable="false">
+            <rect x="1" y="1" width="238" height="168" rx="16" fill="#F7F4EE"/>
+            <use href="#cd4" x="60" y="55"/><use href="#cd4" x="120" y="45"/><use href="#cd4" x="180" y="55"/><use href="#cd4" x="85" y="115"/><use href="#cd4" x="155" y="115"/>
+          </svg>
+            <h3>1. The guards on duty</h3>
+            <p>CD4 cells protect the body from infections.</p>
+          </div>
+          <div class="illus-step">
+            <svg viewBox="0 0 240 170" role="img" aria-label="HIV particles inside some CD4 cells, which have faded, with many new copies of the virus around them" focusable="false">
+            <rect x="1" y="1" width="238" height="168" rx="16" fill="#F7F4EE"/>
+            <use href="#cd4-weak" x="60" y="55"/><use href="#cd4" x="120" y="45"/><use href="#cd4-weak" x="180" y="55"/><use href="#cd4-weak" x="85" y="115"/>
+            <use href="#hiv" x="60" y="55"/><use href="#hiv" x="180" y="55"/><use href="#hiv" x="85" y="115"/>
+            <use href="#hiv" x="30" y="100"/><use href="#hiv" x="140" y="90"/><use href="#hiv" x="205" y="110"/><use href="#hiv" x="160" y="140"/><use href="#hiv" x="35" y="148"/><use href="#hiv" x="210" y="22"/><use href="#hiv" x="25" y="25"/>
+          </svg>
+            <h3>2. HIV takes over</h3>
+            <p>HIV gets inside CD4 cells and uses them to copy itself. The guards weaken.</p>
+          </div>
+          <div class="illus-step">
+            <svg viewBox="0 0 240 170" role="img" aria-label="The CD4 cells are healthy again, and the one remaining HIV particle is crossed out" focusable="false">
+            <rect x="1" y="1" width="238" height="168" rx="16" fill="#F7F4EE"/>
+            <use href="#cd4" x="60" y="55"/><use href="#cd4" x="120" y="45"/><use href="#cd4" x="180" y="55"/><use href="#cd4" x="85" y="115"/><use href="#cd4" x="155" y="115"/>
+            <g transform="translate(205 128)"><use href="#hiv"/><circle r="16" fill="none" stroke="#5C8A6A" stroke-width="3"/><line x1="-11" y1="11" x2="11" y2="-11" stroke="#5C8A6A" stroke-width="3"/></g>
+          </svg>
+            <h3>3. Treatment fights back</h3>
+            <p>HIV medicine (ART) stops the copying, so the guards can recover.</p>
+          </div>
+        </div>
+        <figcaption>How HIV attacks the immune system, and how treatment stops it.</figcaption>
+      </figure>
+
       <h2>What is AIDS?</h2>
       <p>AIDS stands for <strong>acquired immunodeficiency syndrome</strong>. It is not a separate disease; it’s the most advanced stage of HIV infection, which can happen when HIV goes untreated for a long time. A person is diagnosed with AIDS when their CD4 count falls below 200 cells per cubic millimeter of blood, or when they develop certain serious illnesses called opportunistic infections, which take advantage of a weakened immune system.<sup><a href="#src-2">2</a></sup></p>
       <p>Having HIV is not the same as having AIDS. Untreated HIV usually moves through three stages over months and years, and treatment can stop it from getting to the third.<sup><a href="#src-3">3</a></sup> Without treatment, though, people who reach the AIDS stage typically survive about three years.<sup><a href="#src-2">2</a></sup></p>
 
       <h2>How HIV spreads</h2>
       <p>HIV can only spread through six body fluids from a person who has HIV:<sup><a href="#src-4">4</a></sup></p>
-      <ul>
-        <li>Blood</li>
-        <li>Semen and pre-seminal fluid</li>
-        <li>Rectal fluids</li>
-        <li>Vaginal fluids</li>
-        <li>Breast milk</li>
-      </ul>
+      <div class="spread-compare">
+        <div class="spread-col can">
+          <h3>HIV can spread through</h3>
+          <ul aria-label="Body fluids that can spread HIV">
+            <li><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 2 C10 2 4 9 4 12.5 A6 6 0 0 0 16 12.5 C16 9 10 2 10 2 Z" fill="#C9636B"/></svg><span>Blood</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 2 C10 2 4 9 4 12.5 A6 6 0 0 0 16 12.5 C16 9 10 2 10 2 Z" fill="#C9636B"/></svg><span>Semen</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 2 C10 2 4 9 4 12.5 A6 6 0 0 0 16 12.5 C16 9 10 2 10 2 Z" fill="#C9636B"/></svg><span>Pre-seminal fluid</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 2 C10 2 4 9 4 12.5 A6 6 0 0 0 16 12.5 C16 9 10 2 10 2 Z" fill="#C9636B"/></svg><span>Rectal fluids</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 2 C10 2 4 9 4 12.5 A6 6 0 0 0 16 12.5 C16 9 10 2 10 2 Z" fill="#C9636B"/></svg><span>Vaginal fluids</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 2 C10 2 4 9 4 12.5 A6 6 0 0 0 16 12.5 C16 9 10 2 10 2 Z" fill="#C9636B"/></svg><span>Breast milk</span></li>
+          </ul>
+        </div>
+      </div>
       <p>For HIV to spread, one of these fluids has to get into another person’s bloodstream, through a mucous membrane (like the lining of the rectum or vagina), through damaged tissue, or by being injected.<sup><a href="#src-4">4</a></sup> In the United States, most people get HIV through anal or vaginal sex without protection, or by sharing needles, syringes, or other equipment used to inject drugs. HIV can also pass from a parent to their baby during pregnancy, birth, or breastfeeding, though HIV treatment during pregnancy greatly lowers that risk.<sup><a href="#src-4">4</a></sup></p>
 
       <h2>How HIV does <em>not</em> spread</h2>
       <p>This part matters just as much, because fear about casual contact is behind a lot of the stigma people with HIV still face. HIV does not survive long outside the human body, and it can’t reproduce outside a human host. You <strong>cannot</strong> get HIV from:<sup><a href="#src-5">5</a></sup></p>
-      <ul>
-        <li>Hugging, shaking hands, or sitting next to someone</li>
-        <li>Sharing drinks, dishes, food, or a toilet seat</li>
-        <li>Saliva, tears, or sweat</li>
-        <li>Mosquitoes, ticks, or other insects</li>
-        <li>The air or water</li>
-      </ul>
+      <div class="spread-compare">
+        <div class="spread-col cannot">
+          <h3>HIV does not spread through</h3>
+          <ul aria-label="Ways HIV does not spread">
+            <li><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="9" fill="#5C8A6A"/><path d="M6.5 6.5 L13.5 13.5 M13.5 6.5 L6.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Hugging, shaking hands, or sitting next to someone</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="9" fill="#5C8A6A"/><path d="M6.5 6.5 L13.5 13.5 M13.5 6.5 L6.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Sharing drinks, dishes, food, or a toilet seat</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="9" fill="#5C8A6A"/><path d="M6.5 6.5 L13.5 13.5 M13.5 6.5 L6.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Saliva, tears, or sweat</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="9" fill="#5C8A6A"/><path d="M6.5 6.5 L13.5 13.5 M13.5 6.5 L6.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>Mosquitoes, ticks, or other insects</span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="9" fill="#5C8A6A"/><path d="M6.5 6.5 L13.5 13.5 M13.5 6.5 L6.5 13.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg><span>The air or water</span></li>
+          </ul>
+        </div>
+      </div>
       <p>Being friends with, going to school with, or living with someone who has HIV is completely safe.</p>
 
       <figure class="pullquote article-quote">
