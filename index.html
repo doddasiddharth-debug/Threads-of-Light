@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Libre+Baskerville:ital@1&display=swap" rel="stylesheet">
 <meta name="theme-color" content="#3434AA">
-<link rel="stylesheet" href="assets/css/style.css?v=26">
+<link rel="stylesheet" href="assets/css/style.css?v=28">
 </head>
 <body>
 
@@ -50,10 +50,11 @@
 
 <main id="main-content">
 
-  <!-- HERO: an indigo band. There is no photography yet, so the mark itself,
-       huge and faint, is the picture. -->
-  <section class="hero-banner">
-    <div class="hero-mark" aria-hidden="true"><img src="assets/images/logo.png" width="701" height="700" alt=""></div>
+  <!-- HERO: a club photo under an indigo tint, like the ABLE Initiatives
+       homepage. Swap the photo for a newer one any time; keep it a wide group
+       shot, since the text covers the left side. -->
+  <section class="hero-banner has-photo">
+    <img class="hero-banner-img" src="assets/images/timeline/care-packages/2.jpg" width="1280" height="960" loading="eager" fetchpriority="high" decoding="async" alt="Strands of Life members around a table making care packages for breast cancer patients">
     <div class="container hero-grid">
       <div>
         <p class="eyebrow">Youth-led nonprofit</p>
@@ -251,6 +252,24 @@
             <p>Stories go live here and across social, paired with facts and the organizations that can actually help.</p>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS: organisations we work alongside. -->
+  <section class="section partners-section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Partners</span>
+        <h2>Who we work alongside.</h2>
+      </div>
+      <div class="partner-grid reveal">
+        <a class="partner-card" href="https://ableinitiatives.com" target="_blank" rel="noopener">
+          <span class="partner-logo"><img src="assets/images/partners/able-initiatives.png" width="400" height="369" loading="lazy" decoding="async" alt="ABLE Initiatives logo"></span>
+          <span class="partner-role">Partner</span>
+          <strong class="partner-name">ABLE Initiatives</strong>
+          <span class="partner-text">A student-run 501(c)(3) nonprofit making educational resources free and open to every student, through workshops and webinars in college prep, health, business, engineering, and law.</span>
+        </a>
       </div>
     </div>
   </section>
