@@ -15,7 +15,7 @@ deploys to GitHub Pages as-is.
 | `team.html` | The team: co-founders, leadership, editorial |
 | `timeline.html` | Everything the club has done, oldest first; the newest entry is flagged Latest |
 | `stories.html` | Story archive with category filters |
-| `blog.html` | Blog: one card per post; posts in a series go in reading order (Part 1 first) |
+| `blog.html` | Blog: one card per post, ordered so they read best (an overview before the posts that build on it), not simply newest first. No "Part 1/Part 2" labels |
 | `blog-hiv-aids-basics.html` | Blog post: HIV and AIDS, the basics (Lucy Yao, December 2026). Copy it for new posts; numbered sources go in the `article-sources` list at the end |
 | `blog-hiv-to-aids-progression.html` | Blog post: From HIV to AIDS, how the infection progresses (Siddharth Dodda, December 2026), with a progression chart and a test window-period table |
 | `calendar.html` | The twelve-month awareness calendar |
