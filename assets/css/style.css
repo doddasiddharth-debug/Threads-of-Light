@@ -929,3 +929,8 @@ a.story-card:hover h3 { color: var(--brand); }
 /* In-text links inside blog posts (links to other posts and pages; citations keep their own style) */
 .article p > a:not(.link-arrow), .article li > a, .article td > a { color: var(--brand); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; font-weight: 600; }
 .article p > a:not(.link-arrow):hover, .article li > a:hover, .article td > a:hover { color: var(--brand-deep); text-decoration-thickness: 2px; }
+
+/* Event photos inside blog posts */
+.article-figure.is-portrait img { max-width: 420px; margin-inline: auto; }
+.article-figure.is-portrait figcaption { text-align: center; }
+.article-lead-photo:not(.is-portrait) img { aspect-ratio: 3 / 2; object-fit: cover; object-position: center 40%; }

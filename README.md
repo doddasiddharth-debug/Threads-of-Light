@@ -18,8 +18,8 @@ deploys to GitHub Pages as-is.
 | `blog.html` | Blog: posts grouped by awareness month (newest month first). Within a month, cards are ordered so they read best (an overview before the posts that build on it), not simply newest first. No "Part 1/Part 2" labels |
 | `blog-hiv-aids-basics.html` | Blog post: HIV and AIDS, the basics (Lucy Yao, December 2026). Copy it for new posts; numbered sources go in the `article-sources` list at the end |
 | `blog-hiv-to-aids-progression.html` | Blog post: From HIV to AIDS, how the infection progresses (Siddharth Dodda, December 2026), with a progression chart and a test window-period table |
-| `blog-diabetes-basics.html`, `blog-type-1-vs-type-2-diabetes.html`, `blog-prediabetes-prevention.html`, `blog-living-with-diabetes.html` | Diabetes Awareness Month series (November 2026), in reading order: the basics; type 1 vs. type 2; prediabetes and prevention; warning signs, daily care and emergencies |
-| `blog-breast-cancer-basics.html`, `blog-breast-cancer-early-detection.html`, `blog-breast-cancer-risk-factors.html`, `blog-breast-cancer-treatment-support.html` | Breast Cancer Awareness Month series (October 2026), in reading order: the basics; signs and screening; risk factors; treatment and how to support someone |
+| `blog-diabetes-basics.html`, `blog-type-1-vs-type-2-diabetes.html`, `blog-prediabetes-prevention.html`, `blog-living-with-diabetes.html` | Diabetes Awareness Month series (November 2026), in reading order: the basics; type 1 vs. type 2; prediabetes and prevention; living with diabetes and emergencies |
+| `blog-breast-cancer-basics.html`, `blog-breast-cancer-early-detection.html`, `blog-breast-cancer-risk-factors.html`, `blog-breast-cancer-treatment-support.html` | Breast Cancer Awareness Month series (October 2026), in reading order: the basics; finding it early; risk factors; treatment and how to support someone. Each post opens with a photo from that month's club events |
 | `calendar.html` | The twelve-month awareness calendar |
 | `share-your-story.html` | Submission process, form, and FAQ |
 | `get-involved.html` | Volunteer roles, chapters, other ways to help |
@@ -179,3 +179,14 @@ Besides page views it records, as events: clicks on email links
 `window.ableTrack(...)` calls (quizzes passed or failed, calculators used,
 courses completed, certificates made, downloaded or printed; SAT sessions
 finished). Visits from localhost are not counted.
+
+## Writing style for blog posts
+
+Posts should read like a careful student wrote them, not a brochure or a chatbot:
+
+- Open with the subject itself (a fact, a question readers ask, or something the club did), never "This post is about..." or a recap of the series.
+- Headings are the questions readers actually ask ("Is a lump always cancer?"), not "The big picture" or "The takeaway".
+- End sections on the last useful fact. No neat one-line morals, no "The good news is...", "Here's how...", "It's important to...".
+- Vary sentence length, use contractions, and bold only a few key terms.
+- Link to other posts once or twice where it helps; the "Next in this series" link at the bottom does the rest.
+- Use real club details and photos. Never invent quotes or anecdotes. Every number gets a numbered source.
