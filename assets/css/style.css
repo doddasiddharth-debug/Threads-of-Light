@@ -934,3 +934,6 @@ a.story-card:hover h3 { color: var(--brand); }
 .article-figure.is-portrait img { max-width: 420px; margin-inline: auto; }
 .article-figure.is-portrait figcaption { text-align: center; }
 .article-lead-photo:not(.is-portrait) img { aspect-ratio: 3 / 2; object-fit: cover; object-position: center 40%; }
+.timeline-entry.plum.is-reached .entry-marker { border-color: var(--plum); box-shadow: 0 0 0 7px var(--plum-tint); }
+.timeline-entry.plum.is-reached .entry-card { border-color: var(--plum); }
+.timeline-entry.plum.is-reached .entry-ghost { -webkit-text-stroke-color: var(--plum); opacity: 0.45; }
